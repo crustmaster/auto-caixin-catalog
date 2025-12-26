@@ -1,4 +1,4 @@
-name: Weekly Caixin Digest
+name: Weekly Caixin Digest Update
 
 on:
   schedule:
